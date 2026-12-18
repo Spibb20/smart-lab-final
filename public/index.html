@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="mn">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>ICSI 405 — Smart Lab</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <span class="brand-icon">🖥️</span>
+        <div><b>Smart Classroom</b><small>ICSI 405</small></div>
+      </div>
+      <div class="header-right">
+        <span id="connection" class="pill"><i></i> ESP32 хүлээж байна</span><span id="clock"></span>
+      </div>
+    </header>
+    <main>
+      <aside class="nav">
+        <span class="navcaption">WORKSPACE</span
+        ><button class="navbtn active" data-page="dashboard">▦ <span>Dashboard</span></button
+        ><button class="navbtn" data-page="devices">▣ <span>Devices</span></button
+        ><button class="navbtn" data-page="logs">≡ <span>Event logs</span></button>
+        <div class="navbottom">
+          <small>ESP32 / RFID / IoT</small><button id="mode" class="outline">Demo горим</button>
+        </div>
+      </aside>
+      <section class="workspace">
+        <div class="heading">
+          <div>
+            <div class="eyebrow">SMART LAB</div>
+            <h1 id="page-title">Live classroom</h1>
+            <p id="subtitle">Ухаалаг лаборатори</p>
+          </div>
+          <div class="view-actions">
+            <button id="reset" title="Камерын байрлал сэргээх">↺ Reset view</button
+            ><button id="top" title="Дээрээс харах">⌗ Top view</button>
+          </div>
+        </div>
+        <div id="dashboard" class="page">
+          <div class="scene-card">
+            <div class="scene-head">
+              <span><i class="tiny-dot"></i> 3D DIGITAL TWIN</span
+              ><span id="scene-mode">LIVE INPUT</span>
+            </div>
+            <div id="viewport">
+              <canvas id="scene" aria-label="Interactive 3D classroom"></canvas>
+              <div id="labels"></div>
+              <div id="webgl-error" hidden>3D - webgl.</div>
+            </div>
+            <div class="scene-foot">
+              <span>Drag · эргүүлэх / Shift+drag · зөөх / Scroll · zoom</span
+              ><span>● PC1–PC6</span>
+            </div>
+          </div>
+          <div class="bottom-grid">
+            <section class="panel">
+              <div class="panel-title">Сүүлийн үйлдэл <span>EVENT FEED</span></div>
+              <div id="recent"></div>
+            </section>
+            <section class="panel">
+              <div class="panel-title">Туршилтын мэдээлэл</div>
+              <p class="muted">6 компьютерийн төлөвийг ESP32-оос хүлээн авна.</p>
+              <div id="demo-controls" hidden>
+                <button data-demo="pc1">PC1 карт</button><button data-demo="pc2">PC2 чип</button
+                ><button data-demo="pc3">PC3 карт</button><button data-demo="pc4">PC4 карт</button
+                ><button data-demo="pc5">PC5 карт</button><button data-demo="pc6">PC6 карт</button
+                ><button data-demo="unknown">Буруу карт</button
+                ><button data-demo="motion">PIR</button
+                ><button data-demo="door">Дотор мэдрэгч</button
+                ><button data-demo="clear">Reset demo</button>
+              </div>
+              <p id="demo-hint" class="muted">Demo горимоор төхөөрөмжгүй туршиж болно.</p>
+            </section>
+          </div>
+        </div>
+        <div id="devices" class="page" hidden>
+          <section class="panel">
+            <div class="panel-title">Төхөөрөмжийн дэлгэрэнгүй</div>
+            <div id="device-detail"></div>
+          </section>
+        </div>
+        <div id="logs" class="page" hidden>
+          <section class="panel">
+            <div class="panel-title">Үйлдлийн бүртгэл <button id="download">↓ CSV</button></div>
+            <div id="all-logs"></div>
+          </section>
+        </div>
+      </section>
+      <aside class="right">
+        <section class="panel">
+          <div class="panel-title">Room status <span id="freshness">NO DATA</span></div>
+          <div id="room-status"></div>
+        </section>
+        <section class="panel">
+          <div class="panel-title">Computers <span id="pc-count">— / 6</span></div>
+          <div id="pc-status"></div>
+          <p class="muted footnote">
+            PC2, PC3, PC5: бодит LED + 3D. PC1, PC4, PC6: зөвхөн 3D. Мэдээлэлгүй бол — гэж
+            харагдана.
+          </p>
+        </section>
+        <section class="panel">
+          <div class="panel-title">Access control</div>
+          <div id="access"></div>
+        </section>
+        <section class="panel telemetry">
+          <div class="panel-title">ESP32 telemetry</div>
+          <div id="telemetry"></div>
+        </section>
+      </aside>
+    </main>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

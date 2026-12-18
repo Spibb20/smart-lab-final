@@ -1,0 +1,989 @@
+{"seq":1,"type":"boot","data":"ESP32 started","at":1796601510119,"session":1}
+{"seq":2,"type":"rfid","data":"RC522 ready v0x82","at":1796601510281,"session":1}
+{"seq":3,"type":"card","data":"BB:A7:11:07","at":1796601510401,"session":1}
+{"seq":4,"type":"door","data":"open","at":1796601510583,"session":1}
+{"seq":5,"type":"enter","data":"User 2 entered","at":1796601510699,"session":1}
+{"seq":6,"type":"pc_on","data":"PC2 on","at":1796601511551,"session":1}
+{"seq":1,"type":"boot","data":"ESP32 started","at":1796601530120,"session":2}
+{"seq":2,"type":"rfid","data":"RC522 ready v0x82","at":1796601530399,"session":2}
+{"seq":3,"type":"card","data":"BB:A7:11:07","at":1796601536466,"session":2}
+{"seq":4,"type":"door","data":"open","at":1796601536563,"session":2}
+{"seq":5,"type":"enter","data":"User 2 entered","at":1796601536602,"session":2}
+{"seq":6,"type":"pc_on","data":"PC2 on","at":1796601536698,"session":2}
+{"seq":1,"type":"boot","data":"ESP32 started","at":1796601580938,"session":3}
+{"seq":2,"type":"rfid","data":"RC522 ready v0x82","at":1796601581093,"session":3}
+{"seq":1,"type":"boot","data":"ESP32 started","at":1796601593261,"session":4}
+{"seq":2,"type":"rfid","data":"RC522 ready v0x82","at":1796601593566,"session":4}
+{"seq":3,"type":"card","data":"4B:B2:31:07","at":1796601600112,"session":4}
+{"seq":4,"type":"door","data":"open","at":1796601600209,"session":4}
+{"seq":5,"type":"enter","data":"User 1 entered","at":1796601600295,"session":4}
+{"seq":6,"type":"pc_on","data":"PC1 on","at":1796601600383,"session":4}
+{"seq":8,"type":"door","data":"closed","at":1796601669881,"session":4}
+{"seq":9,"type":"card","data":"50:D9:D5:24","at":1796601669970,"session":4}
+{"seq":10,"type":"door","data":"open","at":1796601670116,"session":4}
+{"seq":11,"type":"enter","data":"User 3 entered","at":1796601670265,"session":4}
+{"seq":12,"type":"pc_on","data":"PC3 on","at":1796601670387,"session":4}
+{"seq":13,"type":"door","data":"closed","at":1796601670517,"session":4}
+{"seq":14,"type":"motion","data":"detected","at":1796601670644,"session":4}
+{"seq":15,"type":"motion","data":"clear","at":1796601670893,"session":4}
+{"seq":16,"type":"pc_off","data":"PC1 off (room empty)","at":1796601671006,"session":4}
+{"seq":17,"type":"pc_off","data":"PC3 off (room empty)","at":1796601671106,"session":4}
+{"seq":19,"type":"motion","data":"detected","at":1796601686428,"session":4}
+{"seq":22,"type":"motion","data":"detected","at":1796601689682,"session":4}
+{"seq":23,"type":"motion","data":"clear","at":1796601689780,"session":4}
+{"seq":24,"type":"motion","data":"detected","at":1796601689856,"session":4}
+{"seq":25,"type":"motion","data":"clear","at":1796601690106,"session":4}
+{"seq":26,"type":"motion","data":"detected","at":1796601690229,"session":4}
+{"seq":27,"type":"motion","data":"clear","at":1796601690320,"session":4}
+{"seq":28,"type":"motion","data":"detected","at":1796601690419,"session":4}
+{"seq":29,"type":"motion","data":"clear","at":1796601690494,"session":4}
+{"seq":30,"type":"motion","data":"detected","at":1796601690582,"session":4}
+{"seq":31,"type":"motion","data":"clear","at":1796601690656,"session":4}
+{"seq":32,"type":"motion","data":"detected","at":1796601690772,"session":4}
+{"seq":33,"type":"motion","data":"clear","at":1796601691137,"session":4}
+{"seq":34,"type":"motion","data":"detected","at":1796601691266,"session":4}
+{"seq":35,"type":"motion","data":"clear","at":1796601691370,"session":4}
+{"seq":36,"type":"motion","data":"detected","at":1796601691484,"session":4}
+{"seq":37,"type":"motion","data":"clear","at":1796601691626,"session":4}
+{"seq":38,"type":"motion","data":"detected","at":1796601691783,"session":4}
+{"seq":39,"type":"motion","data":"clear","at":1796601691903,"session":4}
+{"seq":40,"type":"motion","data":"detected","at":1796601691996,"session":4}
+{"seq":41,"type":"motion","data":"clear","at":1796601692106,"session":4}
+{"seq":42,"type":"motion","data":"detected","at":1796601692554,"session":4}
+{"seq":43,"type":"motion","data":"clear","at":1796601692667,"session":4}
+{"seq":44,"type":"motion","data":"detected","at":1796601692794,"session":4}
+{"seq":45,"type":"motion","data":"clear","at":1796601692897,"session":4}
+{"seq":46,"type":"motion","data":"detected","at":1796601693024,"session":4}
+{"seq":47,"type":"motion","data":"clear","at":1796601693100,"session":4}
+{"seq":48,"type":"motion","data":"detected","at":1796601694503,"session":4}
+{"seq":49,"type":"motion","data":"clear","at":1796601695363,"session":4}
+{"seq":50,"type":"motion","data":"detected","at":1796601697174,"session":4}
+{"seq":51,"type":"motion","data":"clear","at":1796601703864,"session":4}
+{"seq":52,"type":"motion","data":"detected","at":1796601705510,"session":4}
+{"seq":53,"type":"motion","data":"clear","at":1796601709099,"session":4}
+{"seq":54,"type":"motion","data":"detected","at":1796601711520,"session":4}
+{"seq":55,"type":"motion","data":"clear","at":1796601712319,"session":4}
+{"seq":56,"type":"motion","data":"detected","at":1796601714605,"session":4}
+{"seq":57,"type":"motion","data":"clear","at":1796601715479,"session":4}
+{"seq":58,"type":"motion","data":"detected","at":1796601720526,"session":4}
+{"seq":59,"type":"motion","data":"clear","at":1796601721464,"session":4}
+{"seq":60,"type":"motion","data":"detected","at":1796601724198,"session":4}
+{"seq":61,"type":"motion","data":"clear","at":1796601724977,"session":4}
+{"seq":62,"type":"motion","data":"detected","at":1796601726706,"session":4}
+{"seq":63,"type":"motion","data":"clear","at":1796601727630,"session":4}
+{"seq":64,"type":"motion","data":"detected","at":1796601729386,"session":4}
+{"seq":65,"type":"motion","data":"clear","at":1796601730955,"session":4}
+{"seq":66,"type":"motion","data":"detected","at":1796601733064,"session":4}
+{"seq":67,"type":"motion","data":"clear","at":1796601733854,"session":4}
+{"seq":1,"type":"boot","data":"ESP32 started","at":1796601850596,"session":5}
+{"seq":2,"type":"rfid","data":"RC522 ready v0x82","at":1796601850686,"session":5}
+{"seq":3,"type":"card","data":"50:D9:D5:24","at":1796601867796,"session":5}
+{"seq":4,"type":"door","data":"open","at":1796601867841,"session":5}
+{"seq":5,"type":"enter","data":"User 3 entered","at":1796601867894,"session":5}
+{"seq":6,"type":"pc_on","data":"PC3 on","at":1796601867937,"session":5}
+{"seq":8,"type":"door","data":"closed","at":1796601925319,"session":5}
+{"seq":9,"type":"motion","data":"detected","at":1796601925545,"session":5}
+{"seq":10,"type":"motion","data":"clear","at":1796601926036,"session":5}
+{"seq":11,"type":"motion","data":"detected","at":1796601926147,"session":5}
+{"seq":12,"type":"motion","data":"clear","at":1796601927254,"session":5}
+{"seq":13,"type":"motion","data":"detected","at":1796601927587,"session":5}
+{"seq":14,"type":"motion","data":"clear","at":1796601927840,"session":5}
+{"seq":15,"type":"motion","data":"detected","at":1796601928132,"session":5}
+{"seq":16,"type":"motion","data":"clear","at":1796601928438,"session":5}
+{"seq":17,"type":"motion","data":"detected","at":1796601928812,"session":5}
+{"seq":18,"type":"motion","data":"clear","at":1796601929327,"session":5}
+{"seq":19,"type":"motion","data":"detected","at":1796601929684,"session":5}
+{"seq":20,"type":"motion","data":"clear","at":1796601929966,"session":5}
+{"seq":21,"type":"pc_off","data":"PC3 off (room empty)","at":1796601930062,"session":5}
+{"seq":26,"type":"motion","data":"detected","at":1796601972635,"session":5}
+{"seq":27,"type":"motion","data":"clear","at":1796601973494,"session":5}
+{"seq":28,"type":"motion","data":"detected","at":1796601975043,"session":5}
+{"seq":29,"type":"motion","data":"clear","at":1796601975856,"session":5}
+{"seq":30,"type":"motion","data":"detected","at":1796601977052,"session":5}
+{"seq":31,"type":"motion","data":"clear","at":1796601979023,"session":5}
+{"seq":32,"type":"motion","data":"detected","at":1796601979188,"session":5}
+{"seq":33,"type":"motion","data":"clear","at":1796601979559,"session":5}
+{"seq":34,"type":"motion","data":"detected","at":1796601979738,"session":5}
+{"seq":35,"type":"motion","data":"clear","at":1796601984610,"session":5}
+{"seq":36,"type":"motion","data":"detected","at":1796601990438,"session":5}
+{"seq":37,"type":"motion","data":"clear","at":1796601990536,"session":5}
+{"seq":38,"type":"motion","data":"detected","at":1796601990604,"session":5}
+{"seq":39,"type":"motion","data":"clear","at":1796601990725,"session":5}
+{"seq":40,"type":"motion","data":"detected","at":1796601990972,"session":5}
+{"seq":41,"type":"motion","data":"clear","at":1796601991059,"session":5}
+{"seq":42,"type":"motion","data":"detected","at":1796601991175,"session":5}
+{"seq":43,"type":"motion","data":"clear","at":1796601991268,"session":5}
+{"seq":44,"type":"motion","data":"detected","at":1796601991366,"session":5}
+{"seq":45,"type":"motion","data":"clear","at":1796601991494,"session":5}
+{"seq":46,"type":"motion","data":"detected","at":1796601991938,"session":5}
+{"seq":47,"type":"motion","data":"clear","at":1796601992015,"session":5}
+{"seq":48,"type":"motion","data":"detected","at":1796601992103,"session":5}
+{"seq":49,"type":"motion","data":"clear","at":1796601992224,"session":5}
+{"seq":50,"type":"motion","data":"detected","at":1796601992345,"session":5}
+{"seq":51,"type":"motion","data":"clear","at":1796601992422,"session":5}
+{"seq":52,"type":"motion","data":"detected","at":1796601992513,"session":5}
+{"seq":53,"type":"motion","data":"clear","at":1796601992588,"session":5}
+{"seq":57,"type":"motion","data":"clear","at":1796602035295,"session":5}
+{"seq":58,"type":"motion","data":"detected","at":1796602036020,"session":5}
+{"seq":59,"type":"motion","data":"clear","at":1796602036191,"session":5}
+{"seq":60,"type":"motion","data":"detected","at":1796602038063,"session":5}
+{"seq":61,"type":"motion","data":"clear","at":1796602038140,"session":5}
+{"seq":62,"type":"motion","data":"detected","at":1796602038292,"session":5}
+{"seq":63,"type":"motion","data":"clear","at":1796602038393,"session":5}
+{"seq":64,"type":"motion","data":"detected","at":1796602038610,"session":5}
+{"seq":65,"type":"motion","data":"clear","at":1796602038683,"session":5}
+{"seq":66,"type":"motion","data":"detected","at":1796602038834,"session":5}
+{"seq":67,"type":"motion","data":"clear","at":1796602039185,"session":5}
+{"seq":68,"type":"motion","data":"detected","at":1796602039335,"session":5}
+{"seq":69,"type":"motion","data":"clear","at":1796602040826,"session":5}
+{"seq":70,"type":"motion","data":"detected","at":1796602042216,"session":5}
+{"seq":71,"type":"motion","data":"clear","at":1796602043411,"session":5}
+{"seq":72,"type":"motion","data":"detected","at":1796602043733,"session":5}
+{"seq":73,"type":"motion","data":"clear","at":1796602044633,"session":5}
+{"seq":74,"type":"motion","data":"detected","at":1796602044842,"session":5}
+{"seq":75,"type":"motion","data":"clear","at":1796602044996,"session":5}
+{"seq":76,"type":"motion","data":"detected","at":1796602045254,"session":5}
+{"seq":77,"type":"motion","data":"clear","at":1796602045689,"session":5}
+{"seq":78,"type":"motion","data":"detected","at":1796602046275,"session":5}
+{"seq":79,"type":"motion","data":"clear","at":1796602046459,"session":5}
+{"seq":80,"type":"motion","data":"detected","at":1796602046643,"session":5}
+{"seq":81,"type":"motion","data":"clear","at":1796602046814,"session":5}
+{"seq":82,"type":"motion","data":"detected","at":1796602047498,"session":5}
+{"seq":83,"type":"motion","data":"clear","at":1796602048119,"session":5}
+{"seq":84,"type":"motion","data":"detected","at":1796602048722,"session":5}
+{"seq":85,"type":"motion","data":"clear","at":1796602049138,"session":5}
+{"seq":86,"type":"motion","data":"detected","at":1796602051233,"session":5}
+{"seq":87,"type":"motion","data":"clear","at":1796602051375,"session":5}
+{"seq":88,"type":"motion","data":"detected","at":1796602052081,"session":5}
+{"seq":89,"type":"motion","data":"clear","at":1796602052276,"session":5}
+{"seq":90,"type":"motion","data":"detected","at":1796602053294,"session":5}
+{"seq":91,"type":"motion","data":"clear","at":1796602053446,"session":5}
+{"seq":92,"type":"motion","data":"detected","at":1796602053876,"session":5}
+{"seq":93,"type":"motion","data":"clear","at":1796602055885,"session":5}
+{"seq":94,"type":"motion","data":"detected","at":1796602059294,"session":5}
+{"seq":95,"type":"motion","data":"clear","at":1796602060151,"session":5}
+{"seq":96,"type":"motion","data":"detected","at":1796602062174,"session":5}
+{"seq":97,"type":"motion","data":"clear","at":1796602063051,"session":5}
+{"seq":98,"type":"motion","data":"detected","at":1796602065760,"session":5}
+{"seq":99,"type":"motion","data":"clear","at":1796602066683,"session":5}
+{"seq":100,"type":"motion","data":"detected","at":1796602068466,"session":5}
+{"seq":101,"type":"motion","data":"clear","at":1796602069200,"session":5}
+{"seq":102,"type":"motion","data":"detected","at":1796602071391,"session":5}
+{"seq":103,"type":"motion","data":"clear","at":1796602072394,"session":5}
+{"seq":104,"type":"motion","data":"detected","at":1796602074626,"session":5}
+{"seq":105,"type":"motion","data":"clear","at":1796602075274,"session":5}
+{"seq":106,"type":"motion","data":"detected","at":1796602081240,"session":5}
+{"seq":107,"type":"motion","data":"clear","at":1796602082163,"session":5}
+{"seq":108,"type":"motion","data":"detected","at":1796602085175,"session":5}
+{"seq":109,"type":"motion","data":"clear","at":1796602086315,"session":5}
+{"seq":110,"type":"motion","data":"detected","at":1796602092683,"session":5}
+{"seq":111,"type":"motion","data":"clear","at":1796602093597,"session":5}
+{"seq":112,"type":"motion","data":"detected","at":1796602096328,"session":5}
+{"seq":113,"type":"motion","data":"clear","at":1796602096698,"session":5}
+{"seq":114,"type":"motion","data":"detected","at":1796602099610,"session":5}
+{"seq":115,"type":"motion","data":"clear","at":1796602100666,"session":5}
+{"seq":116,"type":"motion","data":"detected","at":1796602102789,"session":5}
+{"seq":117,"type":"motion","data":"clear","at":1796602103470,"session":5}
+{"seq":118,"type":"motion","data":"detected","at":1796602105304,"session":5}
+{"seq":119,"type":"motion","data":"clear","at":1796602106268,"session":5}
+{"seq":120,"type":"motion","data":"detected","at":1796602111129,"session":5}
+{"seq":121,"type":"motion","data":"clear","at":1796602111523,"session":5}
+{"seq":122,"type":"motion","data":"detected","at":1796602114687,"session":5}
+{"seq":123,"type":"motion","data":"clear","at":1796602115383,"session":5}
+{"seq":124,"type":"motion","data":"detected","at":1796602117358,"session":5}
+{"seq":125,"type":"motion","data":"clear","at":1796602118596,"session":5}
+{"seq":126,"type":"motion","data":"detected","at":1796602123949,"session":5}
+{"seq":127,"type":"motion","data":"clear","at":1796602124483,"session":5}
+{"seq":128,"type":"motion","data":"detected","at":1796602130334,"session":5}
+{"seq":129,"type":"motion","data":"clear","at":1796602131080,"session":5}
+{"seq":130,"type":"motion","data":"detected","at":1796602136478,"session":5}
+{"seq":131,"type":"motion","data":"clear","at":1796602136652,"session":5}
+{"seq":132,"type":"motion","data":"detected","at":1796602136950,"session":5}
+{"seq":133,"type":"motion","data":"clear","at":1796602138118,"session":5}
+{"seq":134,"type":"motion","data":"detected","at":1796602140054,"session":5}
+{"seq":135,"type":"motion","data":"clear","at":1796602140584,"session":5}
+{"seq":136,"type":"motion","data":"detected","at":1796602143044,"session":5}
+{"seq":137,"type":"motion","data":"clear","at":1796602143539,"session":5}
+{"seq":138,"type":"motion","data":"detected","at":1796602145511,"session":5}
+{"seq":139,"type":"motion","data":"clear","at":1796602146554,"session":5}
+{"seq":140,"type":"motion","data":"detected","at":1796602149349,"session":5}
+{"seq":141,"type":"motion","data":"clear","at":1796602149690,"session":5}
+{"seq":142,"type":"motion","data":"detected","at":1796602152173,"session":5}
+{"seq":143,"type":"motion","data":"clear","at":1796602153463,"session":5}
+{"seq":144,"type":"motion","data":"detected","at":1796602154056,"session":5}
+{"seq":145,"type":"motion","data":"clear","at":1796602154954,"session":5}
+{"seq":146,"type":"motion","data":"detected","at":1796602157128,"session":5}
+{"seq":147,"type":"motion","data":"clear","at":1796602158159,"session":5}
+{"seq":148,"type":"motion","data":"detected","at":1796602160248,"session":5}
+{"seq":149,"type":"motion","data":"clear","at":1796602160748,"session":5}
+{"seq":150,"type":"motion","data":"detected","at":1796602162737,"session":5}
+{"seq":151,"type":"motion","data":"clear","at":1796602163670,"session":5}
+{"seq":152,"type":"motion","data":"detected","at":1796602166275,"session":5}
+{"seq":153,"type":"motion","data":"clear","at":1796602167260,"session":5}
+{"seq":154,"type":"motion","data":"detected","at":1796602173405,"session":5}
+{"seq":155,"type":"motion","data":"clear","at":1796602174024,"session":5}
+{"seq":156,"type":"motion","data":"detected","at":1796602176108,"session":5}
+{"seq":157,"type":"motion","data":"clear","at":1796602177977,"session":5}
+{"seq":158,"type":"motion","data":"detected","at":1796602179942,"session":5}
+{"seq":159,"type":"motion","data":"clear","at":1796602180375,"session":5}
+{"seq":160,"type":"card","data":"82:46:54:D0","at":1796602180452,"session":5}
+{"seq":161,"type":"door","data":"open","at":1796602183509,"session":5}
+{"seq":162,"type":"enter","data":"User 5 entered","at":1796602191482,"session":5}
+{"seq":163,"type":"pc_on","data":"PC5 on","at":1796602192032,"session":5}
+{"seq":164,"type":"door","data":"closed","at":1796602194890,"session":5}
+{"seq":165,"type":"card","data":"82:46:54:D0","at":1796602195279,"session":5}
+{"seq":166,"type":"door","data":"open","at":1796602195398,"session":5}
+{"seq":167,"type":"exit","data":"User 5 exited","at":1796602195583,"session":5}
+{"seq":168,"type":"pc_off","data":"PC5 off","at":1796602195709,"session":5}
+{"seq":169,"type":"door","data":"closed","at":1796602195937,"session":5}
+{"seq":170,"type":"motion","data":"detected","at":1796602196021,"session":5}
+{"seq":171,"type":"card","data":"60:40:DF:24","at":1796602196198,"session":5}
+{"seq":172,"type":"door","data":"open","at":1796602196295,"session":5}
+{"seq":173,"type":"enter","data":"User 6 entered","at":1796602196368,"session":5}
+{"seq":174,"type":"pc_on","data":"PC6 on","at":1796602196483,"session":5}
+{"seq":175,"type":"motion","data":"clear","at":1796602196555,"session":5}
+{"seq":176,"type":"door","data":"closed","at":1796602197879,"session":5}
+{"seq":177,"type":"card","data":"82:46:54:D0","at":1796602197985,"session":5}
+{"seq":178,"type":"door","data":"open","at":1796602198064,"session":5}
+{"seq":179,"type":"enter","data":"User 5 entered","at":1796602198435,"session":5}
+{"seq":180,"type":"pc_on","data":"PC5 on","at":1796602198589,"session":5}
+{"seq":181,"type":"motion","data":"detected","at":1796602198697,"session":5}
+{"seq":182,"type":"door","data":"closed","at":1796602199038,"session":5}
+{"seq":183,"type":"motion","data":"clear","at":1796602199243,"session":5}
+{"seq":184,"type":"card","data":"82:46:54:D0","at":1796602199418,"session":5}
+{"seq":185,"type":"door","data":"open","at":1796602199549,"session":5}
+{"seq":186,"type":"exit","data":"User 5 exited","at":1796602199688,"session":5}
+{"seq":187,"type":"pc_off","data":"PC5 off","at":1796602199831,"session":5}
+{"seq":188,"type":"motion","data":"detected","at":1796602199924,"session":5}
+{"seq":189,"type":"motion","data":"clear","at":1796602200005,"session":5}
+{"seq":190,"type":"door","data":"closed","at":1796602200117,"session":5}
+{"seq":191,"type":"motion","data":"detected","at":1796602200882,"session":5}
+{"seq":192,"type":"card","data":"60:40:DF:24","at":1796602201095,"session":5}
+{"seq":193,"type":"door","data":"open","at":1796602201334,"session":5}
+{"seq":194,"type":"exit","data":"User 6 exited","at":1796602201712,"session":5}
+{"seq":195,"type":"pc_off","data":"PC6 off","at":1796602201974,"session":5}
+{"seq":196,"type":"motion","data":"clear","at":1796602202561,"session":5}
+{"seq":197,"type":"motion","data":"detected","at":1796602203799,"session":5}
+{"seq":198,"type":"door","data":"closed","at":1796602204138,"session":5}
+{"seq":199,"type":"motion","data":"clear","at":1796602204663,"session":5}
+{"seq":200,"type":"card","data":"50:D9:D5:24","at":1796602205612,"session":5}
+{"seq":201,"type":"door","data":"open","at":1796602205740,"session":5}
+{"seq":202,"type":"enter","data":"User 3 entered","at":1796602205911,"session":5}
+{"seq":203,"type":"pc_on","data":"PC3 on","at":1796602206151,"session":5}
+{"seq":204,"type":"motion","data":"detected","at":1796602206493,"session":5}
+{"seq":205,"type":"motion","data":"clear","at":1796602208948,"session":5}
+{"seq":206,"type":"door","data":"closed","at":1796602209144,"session":5}
+{"seq":207,"type":"motion","data":"detected","at":1796602209359,"session":5}
+{"seq":208,"type":"motion","data":"clear","at":1796602214232,"session":5}
+{"seq":209,"type":"motion","data":"detected","at":1796602218453,"session":5}
+{"seq":210,"type":"card","data":"82:46:54:D0","at":1796602219001,"session":5}
+{"seq":211,"type":"door","data":"open","at":1796602219145,"session":5}
+{"seq":212,"type":"enter","data":"User 5 entered","at":1796602219498,"session":5}
+{"seq":213,"type":"pc_on","data":"PC5 on","at":1796602219629,"session":5}
+{"seq":214,"type":"motion","data":"clear","at":1796602219717,"session":5}
+{"seq":215,"type":"door","data":"closed","at":1796602221777,"session":5}
+{"seq":216,"type":"motion","data":"detected","at":1796602222049,"session":5}
+{"seq":217,"type":"motion","data":"clear","at":1796602222670,"session":5}
+{"seq":218,"type":"motion","data":"detected","at":1796602225719,"session":5}
+{"seq":219,"type":"motion","data":"clear","at":1796602226631,"session":5}
+{"seq":220,"type":"card","data":"60:40:DF:24","at":1796602229154,"session":5}
+{"seq":221,"type":"door","data":"open","at":1796602229255,"session":5}
+{"seq":222,"type":"enter","data":"User 6 entered","at":1796602229377,"session":5}
+{"seq":223,"type":"pc_on","data":"PC6 on","at":1796602229448,"session":5}
+{"seq":224,"type":"motion","data":"detected","at":1796602230035,"session":5}
+{"seq":1,"type":"boot","data":"ESP32 started","at":1796602237893,"session":6}
+{"seq":2,"type":"rfid","data":"RC522 ready v0x82","at":1796602238155,"session":6}
+{"seq":3,"type":"card","data":"50:D9:D5:24","at":1796602240430,"session":6}
+{"seq":4,"type":"door","data":"open","at":1796602240613,"session":6}
+{"seq":5,"type":"enter","data":"User 3 entered","at":1796602240730,"session":6}
+{"seq":6,"type":"pc_on","data":"PC3 on","at":1796602240919,"session":6}
+{"seq":8,"type":"door","data":"closed","at":1796602275815,"session":6}
+{"seq":9,"type":"card","data":"50:D9:D5:24","at":1796602275975,"session":6}
+{"seq":10,"type":"door","data":"open","at":1796602276243,"session":6}
+{"seq":11,"type":"exit","data":"User 3 exited","at":1796602276461,"session":6}
+{"seq":12,"type":"pc_off","data":"PC3 off","at":1796602276563,"session":6}
+{"seq":14,"type":"door","data":"closed","at":1796602285779,"session":6}
+{"seq":15,"type":"card","data":"50:D9:D5:24","at":1796602285942,"session":6}
+{"seq":16,"type":"door","data":"open","at":1796602286043,"session":6}
+{"seq":17,"type":"enter","data":"User 3 entered","at":1796602286149,"session":6}
+{"seq":18,"type":"pc_on","data":"PC3 on","at":1796602286275,"session":6}
+{"seq":20,"type":"door","data":"closed","at":1796602298681,"session":6}
+{"seq":21,"type":"card","data":"82:46:54:D0","at":1796602298752,"session":6}
+{"seq":22,"type":"door","data":"open","at":1796602298847,"session":6}
+{"seq":23,"type":"enter","data":"User 5 entered","at":1796602298948,"session":6}
+{"seq":24,"type":"pc_on","data":"PC5 on","at":1796602299175,"session":6}
+{"seq":25,"type":"motion","data":"detected","at":1796602299299,"session":6}
+{"seq":26,"type":"motion","data":"clear","at":1796602299384,"session":6}
+{"seq":27,"type":"motion","data":"detected","at":1796602299486,"session":6}
+{"seq":28,"type":"door","data":"closed","at":1796602299560,"session":6}
+{"seq":29,"type":"motion","data":"clear","at":1796602299821,"session":6}
+{"seq":30,"type":"motion","data":"detected","at":1796602299920,"session":6}
+{"seq":31,"type":"motion","data":"clear","at":1796602300015,"session":6}
+{"seq":32,"type":"motion","data":"detected","at":1796602300148,"session":6}
+{"seq":33,"type":"motion","data":"clear","at":1796602300257,"session":6}
+{"seq":34,"type":"motion","data":"detected","at":1796602300350,"session":6}
+{"seq":35,"type":"motion","data":"clear","at":1796602300441,"session":6}
+{"seq":36,"type":"motion","data":"detected","at":1796602300524,"session":6}
+{"seq":37,"type":"motion","data":"clear","at":1796602300595,"session":6}
+{"seq":38,"type":"pc_off","data":"PC3 off (room empty)","at":1796602300856,"session":6}
+{"seq":39,"type":"pc_off","data":"PC5 off (room empty)","at":1796602300945,"session":6}
+{"seq":46,"type":"motion","data":"detected","at":1796602334230,"session":6}
+{"seq":47,"type":"motion","data":"clear","at":1796602334429,"session":6}
+{"seq":48,"type":"motion","data":"detected","at":1796602334572,"session":6}
+{"seq":49,"type":"motion","data":"clear","at":1796602334945,"session":6}
+{"seq":50,"type":"motion","data":"detected","at":1796602335069,"session":6}
+{"seq":51,"type":"card","data":"82:46:54:D0","at":1796602335183,"session":6}
+{"seq":52,"type":"door","data":"open","at":1796602335272,"session":6}
+{"seq":53,"type":"enter","data":"User 5 entered","at":1796602335392,"session":6}
+{"seq":54,"type":"pc_on","data":"PC5 on","at":1796602335661,"session":6}
+{"seq":55,"type":"motion","data":"clear","at":1796602335852,"session":6}
+{"seq":56,"type":"motion","data":"detected","at":1796602335966,"session":6}
+{"seq":57,"type":"motion","data":"clear","at":1796602336055,"session":6}
+{"seq":58,"type":"door","data":"closed","at":1796602336167,"session":6}
+{"seq":59,"type":"motion","data":"detected","at":1796602336252,"session":6}
+{"seq":60,"type":"motion","data":"clear","at":1796602336328,"session":6}
+{"seq":61,"type":"pc_off","data":"PC5 off (room empty)","at":1796602336406,"session":6}
+{"seq":64,"type":"door","data":"open","at":1796602363340,"session":6}
+{"seq":65,"type":"enter","data":"User 6 entered","at":1796602363458,"session":6}
+{"seq":66,"type":"pc_on","data":"PC6 on","at":1796602363558,"session":6}
+{"seq":74,"type":"motion","data":"clear","at":1796602384801,"session":6}
+{"seq":75,"type":"motion","data":"detected","at":1796602384863,"session":6}
+{"seq":76,"type":"motion","data":"clear","at":1796602385149,"session":6}
+{"seq":77,"type":"card","data":"50:D9:D5:24","at":1796602385255,"session":6}
+{"seq":78,"type":"door","data":"open","at":1796602385332,"session":6}
+{"seq":79,"type":"enter","data":"User 3 entered","at":1796602385437,"session":6}
+{"seq":80,"type":"pc_on","data":"PC3 on","at":1796602385705,"session":6}
+{"seq":81,"type":"motion","data":"detected","at":1796602385795,"session":6}
+{"seq":82,"type":"motion","data":"clear","at":1796602385926,"session":6}
+{"seq":83,"type":"motion","data":"detected","at":1796602386005,"session":6}
+{"seq":84,"type":"door","data":"closed","at":1796602386079,"session":6}
+{"seq":85,"type":"motion","data":"clear","at":1796602386175,"session":6}
+{"seq":86,"type":"motion","data":"detected","at":1796602386259,"session":6}
+{"seq":87,"type":"motion","data":"clear","at":1796602386435,"session":6}
+{"seq":88,"type":"pc_off","data":"PC3 off (room empty)","at":1796602386545,"session":6}
+{"seq":89,"type":"pc_off","data":"PC6 off (room empty)","at":1796602386745,"session":6}
+{"seq":91,"type":"card","data":"4B:B2:31:07","at":1796602423150,"session":6}
+{"seq":92,"type":"door","data":"open","at":1796602423253,"session":6}
+{"seq":93,"type":"enter","data":"User 1 entered","at":1796602423334,"session":6}
+{"seq":94,"type":"pc_on","data":"PC1 on","at":1796602423617,"session":6}
+{"seq":96,"type":"motion","data":"detected","at":1796602432754,"session":6}
+{"seq":97,"type":"motion","data":"clear","at":1796602432847,"session":6}
+{"seq":98,"type":"door","data":"closed","at":1796602433000,"session":6}
+{"seq":99,"type":"motion","data":"detected","at":1796602433125,"session":6}
+{"seq":100,"type":"motion","data":"clear","at":1796602433266,"session":6}
+{"seq":101,"type":"motion","data":"detected","at":1796602433350,"session":6}
+{"seq":102,"type":"motion","data":"clear","at":1796602433563,"session":6}
+{"seq":103,"type":"motion","data":"detected","at":1796602433777,"session":6}
+{"seq":104,"type":"motion","data":"clear","at":1796602433876,"session":6}
+{"seq":105,"type":"motion","data":"detected","at":1796602434158,"session":6}
+{"seq":106,"type":"motion","data":"clear","at":1796602434336,"session":6}
+{"seq":107,"type":"motion","data":"detected","at":1796602434430,"session":6}
+{"seq":108,"type":"motion","data":"clear","at":1796602434535,"session":6}
+{"seq":109,"type":"motion","data":"detected","at":1796602434739,"session":6}
+{"seq":110,"type":"motion","data":"clear","at":1796602434820,"session":6}
+{"seq":111,"type":"motion","data":"detected","at":1796602434895,"session":6}
+{"seq":112,"type":"motion","data":"clear","at":1796602435012,"session":6}
+{"seq":113,"type":"motion","data":"detected","at":1796602435165,"session":6}
+{"seq":114,"type":"motion","data":"clear","at":1796602435245,"session":6}
+{"seq":115,"type":"motion","data":"detected","at":1796602435330,"session":6}
+{"seq":116,"type":"motion","data":"clear","at":1796602435528,"session":6}
+{"seq":117,"type":"motion","data":"detected","at":1796602435648,"session":6}
+{"seq":118,"type":"motion","data":"clear","at":1796602435760,"session":6}
+{"seq":119,"type":"motion","data":"detected","at":1796602435865,"session":6}
+{"seq":120,"type":"motion","data":"clear","at":1796602435979,"session":6}
+{"seq":121,"type":"motion","data":"detected","at":1796602437130,"session":6}
+{"seq":122,"type":"motion","data":"clear","at":1796602438074,"session":6}
+{"seq":123,"type":"motion","data":"detected","at":1796602440203,"session":6}
+{"seq":124,"type":"motion","data":"clear","at":1796602441120,"session":6}
+{"seq":125,"type":"motion","data":"detected","at":1796602443165,"session":6}
+{"seq":126,"type":"motion","data":"clear","at":1796602443925,"session":6}
+{"seq":127,"type":"motion","data":"detected","at":1796602448834,"session":6}
+{"seq":128,"type":"motion","data":"clear","at":1796602448955,"session":6}
+{"seq":129,"type":"motion","data":"detected","at":1796602449176,"session":6}
+{"seq":130,"type":"motion","data":"clear","at":1796602450254,"session":6}
+{"seq":131,"type":"motion","data":"detected","at":1796602451875,"session":6}
+{"seq":132,"type":"motion","data":"clear","at":1796602452945,"session":6}
+{"seq":133,"type":"motion","data":"detected","at":1796602455147,"session":6}
+{"seq":134,"type":"motion","data":"clear","at":1796602455905,"session":6}
+{"seq":135,"type":"motion","data":"detected","at":1796602458111,"session":6}
+{"seq":136,"type":"motion","data":"clear","at":1796602459045,"session":6}
+{"seq":137,"type":"motion","data":"detected","at":1796602464876,"session":6}
+{"seq":138,"type":"motion","data":"clear","at":1796602465658,"session":6}
+{"seq":139,"type":"pc_off","data":"PC1 off (room empty)","at":1796602475642,"session":6}
+{"seq":1,"type":"boot","data":"ESP32 started","at":1796602549057,"session":1}
+{"seq":2,"type":"rfid","data":"RC522 ready v0x82","at":1796602549146,"session":1}
+{"seq":1,"type":"boot","data":"ESP32 started","at":1796602639384,"session":2}
+{"seq":2,"type":"rfid","data":"RC522 ready v0x82","at":1796602639432,"session":2}
+{"seq":3,"type":"card","data":"60:40:DF:24","at":1796602644385,"session":2}
+{"seq":4,"type":"door","data":"open","at":1796602644555,"session":2}
+{"seq":5,"type":"enter","data":"User 6 entered","at":1796602644623,"session":2}
+{"seq":6,"type":"pc_on","data":"PC6 on","at":1796602644876,"session":2}
+{"seq":7,"type":"door","data":"closed","at":1796602647466,"session":2}
+{"seq":8,"type":"card","data":"60:40:DF:24","at":1796602654531,"session":2}
+{"seq":9,"type":"door","data":"open","at":1796602654581,"session":2}
+{"seq":10,"type":"exit","data":"User 6 exited","at":1796602654659,"session":2}
+{"seq":11,"type":"pc_off","data":"PC6 off","at":1796602654724,"session":2}
+{"seq":12,"type":"door","data":"closed","at":1796602657606,"session":2}
+{"seq":13,"type":"motion","data":"detected","at":1796602667936,"session":2}
+{"seq":14,"type":"motion","data":"clear","at":1796602669060,"session":2}
+{"seq":15,"type":"motion","data":"detected","at":1796602672960,"session":2}
+{"seq":16,"type":"motion","data":"clear","at":1796602673571,"session":2}
+{"seq":17,"type":"card","data":"60:40:DF:24","at":1796602678761,"session":2}
+{"seq":18,"type":"door","data":"open","at":1796602678809,"session":2}
+{"seq":19,"type":"enter","data":"User 6 entered","at":1796602678884,"session":2}
+{"seq":20,"type":"pc_on","data":"PC6 on","at":1796602678939,"session":2}
+{"seq":21,"type":"motion","data":"detected","at":1796602679036,"session":2}
+{"seq":22,"type":"motion","data":"clear","at":1796602679816,"session":2}
+{"seq":23,"type":"door","data":"closed","at":1796602681985,"session":2}
+{"seq":24,"type":"motion","data":"detected","at":1796602682208,"session":2}
+{"seq":25,"type":"motion","data":"clear","at":1796602682722,"session":2}
+{"seq":26,"type":"card","data":"60:40:DF:24","at":1796602684195,"session":2}
+{"seq":27,"type":"door","data":"open","at":1796602684281,"session":2}
+{"seq":28,"type":"exit","data":"User 6 exited","at":1796602684369,"session":2}
+{"seq":29,"type":"pc_off","data":"PC6 off","at":1796602684448,"session":2}
+{"seq":30,"type":"motion","data":"detected","at":1796602684503,"session":2}
+{"seq":31,"type":"motion","data":"clear","at":1796602685497,"session":2}
+{"seq":32,"type":"door","data":"closed","at":1796602687327,"session":2}
+{"seq":33,"type":"motion","data":"detected","at":1796602687378,"session":2}
+{"seq":34,"type":"motion","data":"clear","at":1796602688214,"session":2}
+{"seq":1,"type":"boot","data":"ESP32 started","at":1796602703654,"session":3}
+{"seq":2,"type":"rfid","data":"RC522 ready v0x82","at":1796602703701,"session":3}
+{"seq":3,"type":"card","data":"BB:A7:11:07","at":1796602703781,"session":3}
+{"seq":4,"type":"denied","data":"Unknown card BB:A7:11:07","at":1796602703848,"session":3}
+{"seq":5,"type":"card","data":"BB:A7:11:07","at":1796602705292,"session":3}
+{"seq":6,"type":"denied","data":"Unknown card BB:A7:11:07","at":1796602705367,"session":3}
+{"seq":7,"type":"card","data":"50:D9:D5:24","at":1796602709515,"session":3}
+{"seq":8,"type":"door","data":"open","at":1796602709608,"session":3}
+{"seq":9,"type":"enter","data":"User 3 entered","at":1796602709662,"session":3}
+{"seq":10,"type":"pc_on","data":"PC3 on","at":1796602709865,"session":3}
+{"seq":11,"type":"door","data":"closed","at":1796602714138,"session":3}
+{"seq":12,"type":"card","data":"50:D9:D5:24","at":1796602717500,"session":3}
+{"seq":13,"type":"door","data":"open","at":1796602717557,"session":3}
+{"seq":14,"type":"exit","data":"User 3 exited","at":1796602717645,"session":3}
+{"seq":15,"type":"pc_off","data":"PC3 off","at":1796602717860,"session":3}
+{"seq":16,"type":"door","data":"closed","at":1796602720987,"session":3}
+{"seq":17,"type":"motion","data":"detected","at":1796602732442,"session":3}
+{"seq":18,"type":"motion","data":"clear","at":1796602733335,"session":3}
+{"seq":19,"type":"motion","data":"detected","at":1796602735081,"session":3}
+{"seq":20,"type":"motion","data":"clear","at":1796602736242,"session":3}
+{"seq":21,"type":"motion","data":"detected","at":1796602743356,"session":3}
+{"seq":22,"type":"motion","data":"clear","at":1796602744296,"session":3}
+{"seq":23,"type":"motion","data":"detected","at":1796602746651,"session":3}
+{"seq":24,"type":"card","data":"4B:B2:31:07","at":1796602746727,"session":3}
+{"seq":25,"type":"door","data":"open","at":1796602746806,"session":3}
+{"seq":26,"type":"enter","data":"User 4 entered","at":1796602746959,"session":3}
+{"seq":27,"type":"pc_on","data":"PC4 on","at":1796602747040,"session":3}
+{"seq":28,"type":"motion","data":"clear","at":1796602747112,"session":3}
+{"seq":29,"type":"motion","data":"detected","at":1796602748671,"session":3}
+{"seq":30,"type":"motion","data":"clear","at":1796602749451,"session":3}
+{"seq":31,"type":"door","data":"closed","at":1796602749585,"session":3}
+{"seq":32,"type":"motion","data":"detected","at":1796602752011,"session":3}
+{"seq":33,"type":"card","data":"BB:A7:11:07","at":1796602752821,"session":3}
+{"seq":34,"type":"denied","data":"Unknown card BB:A7:11:07","at":1796602752856,"session":3}
+{"seq":35,"type":"motion","data":"clear","at":1796602752912,"session":3}
+{"seq":36,"type":"card","data":"BB:A7:11:07","at":1796602756885,"session":3}
+{"seq":37,"type":"denied","data":"Unknown card BB:A7:11:07","at":1796602757030,"session":3}
+{"seq":38,"type":"card","data":"4B:B2:31:07","at":1796602758863,"session":3}
+{"seq":39,"type":"door","data":"open","at":1796602758906,"session":3}
+{"seq":40,"type":"exit","data":"User 4 exited","at":1796602758948,"session":3}
+{"seq":41,"type":"pc_off","data":"PC4 off","at":1796602758993,"session":3}
+{"seq":42,"type":"motion","data":"detected","at":1796602759193,"session":3}
+{"seq":43,"type":"motion","data":"clear","at":1796602759903,"session":3}
+{"seq":44,"type":"motion","data":"detected","at":1796602761528,"session":3}
+{"seq":1,"type":"boot","data":"ESP32 started","at":1796602777523,"session":4}
+{"seq":2,"type":"rfid","data":"RC522 ready v0x82","at":1796602777618,"session":4}
+{"seq":3,"type":"card","data":"60:40:DF:24","at":1796602780376,"session":4}
+{"seq":4,"type":"door","data":"open","at":1796602780439,"session":4}
+{"seq":5,"type":"enter","data":"User 2 entered","at":1796602780490,"session":4}
+{"seq":6,"type":"pc_on","data":"PC2 on","at":1796602780534,"session":4}
+{"seq":7,"type":"door","data":"closed","at":1796602783472,"session":4}
+{"seq":8,"type":"card","data":"82:46:54:D0","at":1796602784304,"session":4}
+{"seq":9,"type":"door","data":"open","at":1796602784403,"session":4}
+{"seq":10,"type":"enter","data":"User 1 entered","at":1796602784478,"session":4}
+{"seq":11,"type":"pc_on","data":"PC1 on","at":1796602784554,"session":4}
+{"seq":12,"type":"door","data":"closed","at":1796602787301,"session":4}
+{"seq":13,"type":"card","data":"50:D9:D5:24","at":1796602788077,"session":4}
+{"seq":14,"type":"door","data":"open","at":1796602788192,"session":4}
+{"seq":15,"type":"enter","data":"User 3 entered","at":1796602788274,"session":4}
+{"seq":16,"type":"pc_on","data":"PC3 on","at":1796602788329,"session":4}
+{"seq":17,"type":"door","data":"closed","at":1796602790939,"session":4}
+{"seq":18,"type":"card","data":"50:D9:D5:24","at":1796602800685,"session":4}
+{"seq":19,"type":"door","data":"open","at":1796602800916,"session":4}
+{"seq":20,"type":"exit","data":"User 3 exited","at":1796602800963,"session":4}
+{"seq":21,"type":"pc_off","data":"PC3 off","at":1796602801025,"session":4}
+{"seq":22,"type":"card","data":"82:46:54:D0","at":1796602802795,"session":4}
+{"seq":23,"type":"exit","data":"User 1 exited","at":1796602802856,"session":4}
+{"seq":24,"type":"pc_off","data":"PC1 off","at":1796602802910,"session":4}
+{"seq":25,"type":"door","data":"closed","at":1796602806009,"session":4}
+{"seq":26,"type":"motion","data":"detected","at":1796602806073,"session":4}
+{"seq":27,"type":"motion","data":"clear","at":1796602807015,"session":4}
+{"seq":28,"type":"card","data":"60:40:DF:24","at":1796602807064,"session":4}
+{"seq":29,"type":"door","data":"open","at":1796602807114,"session":4}
+{"seq":30,"type":"exit","data":"User 2 exited","at":1796602807185,"session":4}
+{"seq":31,"type":"pc_off","data":"PC2 off","at":1796602807320,"session":4}
+{"seq":32,"type":"motion","data":"detected","at":1796602808514,"session":4}
+{"seq":33,"type":"motion","data":"clear","at":1796602809417,"session":4}
+{"seq":34,"type":"door","data":"closed","at":1796602810371,"session":4}
+{"seq":35,"type":"motion","data":"detected","at":1796602811803,"session":4}
+{"seq":36,"type":"card","data":"82:46:54:D0","at":1796602812631,"session":4}
+{"seq":37,"type":"door","data":"open","at":1796602812682,"session":4}
+{"seq":38,"type":"enter","data":"User 1 entered","at":1796602812774,"session":4}
+{"seq":39,"type":"pc_on","data":"PC1 on","at":1796602812842,"session":4}
+{"seq":40,"type":"motion","data":"clear","at":1796602812914,"session":4}
+{"seq":41,"type":"motion","data":"detected","at":1796602814264,"session":4}
+{"seq":42,"type":"motion","data":"clear","at":1796602815270,"session":4}
+{"seq":43,"type":"door","data":"closed","at":1796602815522,"session":4}
+{"seq":44,"type":"motion","data":"detected","at":1796602817028,"session":4}
+{"seq":45,"type":"motion","data":"clear","at":1796602817711,"session":4}
+{"seq":46,"type":"motion","data":"detected","at":1796602819925,"session":4}
+{"seq":47,"type":"motion","data":"clear","at":1796602820713,"session":4}
+{"seq":48,"type":"motion","data":"detected","at":1796602822811,"session":4}
+{"seq":49,"type":"motion","data":"clear","at":1796602823711,"session":4}
+{"seq":50,"type":"motion","data":"detected","at":1796602825984,"session":4}
+{"seq":51,"type":"motion","data":"clear","at":1796602827386,"session":4}
+{"seq":52,"type":"motion","data":"detected","at":1796602830058,"session":4}
+{"seq":53,"type":"card","data":"82:46:54:D0","at":1796602830177,"session":4}
+{"seq":54,"type":"door","data":"open","at":1796602830766,"session":4}
+{"seq":55,"type":"exit","data":"User 1 exited","at":1796602832129,"session":4}
+{"seq":56,"type":"pc_off","data":"PC1 off","at":1796602832183,"session":4}
+{"seq":57,"type":"motion","data":"clear","at":1796602832229,"session":4}
+{"seq":58,"type":"door","data":"closed","at":1796602832272,"session":4}
+{"seq":59,"type":"motion","data":"detected","at":1796602832336,"session":4}
+{"seq":60,"type":"motion","data":"clear","at":1796602832915,"session":4}
+{"seq":61,"type":"motion","data":"detected","at":1796602870094,"session":4}
+{"seq":62,"type":"motion","data":"clear","at":1796602871118,"session":4}
+{"seq":63,"type":"motion","data":"detected","at":1796602874628,"session":4}
+{"seq":64,"type":"motion","data":"clear","at":1796602874689,"session":4}
+{"seq":65,"type":"motion","data":"detected","at":1796602876631,"session":4}
+{"seq":66,"type":"motion","data":"clear","at":1796602877572,"session":4}
+{"seq":1,"type":"boot","data":"ESP32 started","at":1796602899135,"session":5}
+{"seq":2,"type":"rfid","data":"RC522 ready v0x82","at":1796602899200,"session":5}
+{"seq":3,"type":"card","data":"50:D9:D5:24","at":1796602905011,"session":5}
+{"seq":4,"type":"door","data":"open","at":1796602905092,"session":5}
+{"seq":5,"type":"enter","data":"User 3 entered","at":1796602905137,"session":5}
+{"seq":6,"type":"pc_on","data":"PC3 on","at":1796602905351,"session":5}
+{"seq":1,"type":"boot","data":"ESP32 started","at":1796603027261,"session":1}
+{"seq":2,"type":"rfid","data":"RC522 ready v0x82","at":1796603027345,"session":1}
+{"seq":1,"type":"boot","data":"ESP32 started","at":1796603043796,"session":2}
+{"seq":2,"type":"rfid","data":"RC522 ready v0x82","at":1796603043921,"session":2}
+{"seq":3,"type":"card","data":"82:46:54:D0","at":1796603059970,"session":2}
+{"seq":4,"type":"door","data":"open","at":1796603060029,"session":2}
+{"seq":5,"type":"enter","data":"User 1 entered","at":1796603060080,"session":2}
+{"seq":6,"type":"pc_on","data":"PC1 on","at":1796603060121,"session":2}
+{"seq":7,"type":"door","data":"closed","at":1796603063088,"session":2}
+{"seq":8,"type":"motion","data":"detected","at":1796603074731,"session":2}
+{"seq":9,"type":"motion","data":"clear","at":1796603075451,"session":2}
+{"seq":10,"type":"motion","data":"detected","at":1796603077986,"session":2}
+{"seq":11,"type":"motion","data":"clear","at":1796603079017,"session":2}
+{"seq":12,"type":"motion","data":"detected","at":1796603081554,"session":2}
+{"seq":13,"type":"motion","data":"clear","at":1796603082615,"session":2}
+{"seq":14,"type":"card","data":"82:46:54:D0","at":1796603087588,"session":2}
+{"seq":15,"type":"door","data":"open","at":1796603087854,"session":2}
+{"seq":16,"type":"exit","data":"User 1 exited","at":1796603087907,"session":2}
+{"seq":17,"type":"pc_off","data":"PC1 off","at":1796603087966,"session":2}
+{"seq":18,"type":"motion","data":"detected","at":1796603088008,"session":2}
+{"seq":19,"type":"motion","data":"clear","at":1796603088746,"session":2}
+{"seq":20,"type":"door","data":"closed","at":1796603090893,"session":2}
+{"seq":21,"type":"motion","data":"detected","at":1796603091122,"session":2}
+{"seq":22,"type":"motion","data":"clear","at":1796603092055,"session":2}
+{"seq":23,"type":"motion","data":"detected","at":1796603093818,"session":2}
+{"seq":24,"type":"motion","data":"clear","at":1796603094994,"session":2}
+{"seq":25,"type":"motion","data":"detected","at":1796603101468,"session":2}
+{"seq":26,"type":"motion","data":"clear","at":1796603102354,"session":2}
+{"seq":27,"type":"motion","data":"detected","at":1796603104103,"session":2}
+{"seq":28,"type":"motion","data":"clear","at":1796603105126,"session":2}
+{"seq":29,"type":"motion","data":"detected","at":1796603108207,"session":2}
+{"seq":30,"type":"motion","data":"clear","at":1796603108427,"session":2}
+{"seq":31,"type":"motion","data":"detected","at":1796603110353,"session":2}
+{"seq":32,"type":"motion","data":"clear","at":1796603111212,"session":2}
+{"seq":33,"type":"card","data":"60:40:DF:24","at":1796603111789,"session":2}
+{"seq":34,"type":"door","data":"open","at":1796603111840,"session":2}
+{"seq":35,"type":"enter","data":"User 2 entered","at":1796603111920,"session":2}
+{"seq":36,"type":"pc_on","data":"PC2 on","at":1796603111961,"session":2}
+{"seq":37,"type":"motion","data":"detected","at":1796603112821,"session":2}
+{"seq":38,"type":"motion","data":"clear","at":1796603113692,"session":2}
+{"seq":39,"type":"door","data":"closed","at":1796603114724,"session":2}
+{"seq":40,"type":"motion","data":"detected","at":1796603115644,"session":2}
+{"seq":41,"type":"motion","data":"clear","at":1796603116544,"session":2}
+{"seq":42,"type":"card","data":"60:40:DF:24","at":1796603119061,"session":2}
+{"seq":43,"type":"door","data":"open","at":1796603119104,"session":2}
+{"seq":44,"type":"exit","data":"User 2 exited","at":1796603119157,"session":2}
+{"seq":45,"type":"pc_off","data":"PC2 off","at":1796603119208,"session":2}
+{"seq":46,"type":"motion","data":"detected","at":1796603119420,"session":2}
+{"seq":47,"type":"motion","data":"clear","at":1796603119898,"session":2}
+{"seq":48,"type":"door","data":"closed","at":1796603121801,"session":2}
+{"seq":49,"type":"motion","data":"detected","at":1796603121900,"session":2}
+{"seq":50,"type":"motion","data":"clear","at":1796603122660,"session":2}
+{"seq":51,"type":"motion","data":"detected","at":1796603125916,"session":2}
+{"seq":52,"type":"motion","data":"clear","at":1796603126941,"session":2}
+{"seq":53,"type":"motion","data":"detected","at":1796603129634,"session":2}
+{"seq":54,"type":"motion","data":"clear","at":1796603130348,"session":2}
+{"seq":55,"type":"motion","data":"detected","at":1796603132473,"session":2}
+{"seq":56,"type":"motion","data":"clear","at":1796603133376,"session":2}
+{"seq":57,"type":"motion","data":"detected","at":1796603136752,"session":2}
+{"seq":58,"type":"motion","data":"clear","at":1796603137366,"session":2}
+{"seq":59,"type":"motion","data":"detected","at":1796603139367,"session":2}
+{"seq":60,"type":"motion","data":"clear","at":1796603140234,"session":2}
+{"seq":61,"type":"motion","data":"detected","at":1796603142210,"session":2}
+{"seq":62,"type":"motion","data":"clear","at":1796603142920,"session":2}
+{"seq":1,"type":"boot","data":"ESP32 started","at":1796603177449,"session":3}
+{"seq":2,"type":"rfid","data":"RC522 ready v0x82","at":1796603177687,"session":3}
+{"seq":3,"type":"motion","data":"detected","at":1796603215856,"session":3}
+{"seq":4,"type":"motion","data":"clear","at":1796603216451,"session":3}
+{"seq":5,"type":"motion","data":"detected","at":1796603220234,"session":3}
+{"seq":6,"type":"motion","data":"clear","at":1796603221258,"session":3}
+{"seq":7,"type":"motion","data":"detected","at":1796603224143,"session":3}
+{"seq":8,"type":"motion","data":"clear","at":1796603225053,"session":3}
+{"seq":9,"type":"motion","data":"detected","at":1796603227942,"session":3}
+{"seq":10,"type":"motion","data":"clear","at":1796603228945,"session":3}
+{"seq":11,"type":"card","data":"82:46:54:D0","at":1796603229080,"session":3}
+{"seq":12,"type":"door","data":"open","at":1796603229139,"session":3}
+{"seq":13,"type":"enter","data":"User 1 entered","at":1796603229201,"session":3}
+{"seq":14,"type":"pc_on","data":"PC1 on","at":1796603229266,"session":3}
+{"seq":15,"type":"motion","data":"detected","at":1796603230486,"session":3}
+{"seq":16,"type":"motion","data":"clear","at":1796603231394,"session":3}
+{"seq":17,"type":"door","data":"closed","at":1796603232439,"session":3}
+{"seq":18,"type":"motion","data":"detected","at":1796603238599,"session":3}
+{"seq":19,"type":"motion","data":"clear","at":1796603239276,"session":3}
+{"seq":20,"type":"motion","data":"detected","at":1796603240990,"session":3}
+{"seq":21,"type":"motion","data":"clear","at":1796603242205,"session":3}
+{"seq":22,"type":"pc_off","data":"PC1 off (room empty)","at":1796603251824,"session":3}
+{"seq":1,"type":"boot","data":"ESP32 started","at":1796603286678,"session":4}
+{"seq":2,"type":"rfid","data":"RC522 ready v0x82","at":1796603286736,"session":4}
+{"seq":3,"type":"motion","data":"detected","at":1796603313956,"session":4}
+{"seq":1,"type":"boot","data":"ESP32 started","at":1796603367347,"session":5}
+{"seq":2,"type":"rfid","data":"RC522 ready v0x82","at":1796603367440,"session":5}
+{"seq":3,"type":"card","data":"50:D9:D5:24","at":1796603375072,"session":5}
+{"seq":4,"type":"door","data":"open","at":1796603375221,"session":5}
+{"seq":5,"type":"enter","data":"User 3 entered","at":1796603375319,"session":5}
+{"seq":6,"type":"pc_on","data":"PC3 on","at":1796603375419,"session":5}
+{"seq":1,"type":"boot","data":"ESP32 started","at":1796603455255,"session":6}
+{"seq":2,"type":"rfid","data":"RC522 ready v0x82","at":1796603455301,"session":6}
+{"seq":3,"type":"card","data":"60:40:DF:24","at":1796603459875,"session":6}
+{"seq":4,"type":"door","data":"open","at":1796603459919,"session":6}
+{"seq":5,"type":"enter","data":"User 2 entered","at":1796603459981,"session":6}
+{"seq":6,"type":"pc_on","data":"PC2 on","at":1796603460035,"session":6}
+{"seq":7,"type":"door","data":"closed","at":1796603462745,"session":6}
+{"seq":8,"type":"card","data":"60:40:DF:24","at":1796603466107,"session":6}
+{"seq":9,"type":"door","data":"open","at":1796603466192,"session":6}
+{"seq":10,"type":"exit","data":"User 2 exited","at":1796603466231,"session":6}
+{"seq":11,"type":"pc_off","data":"PC2 off","at":1796603466320,"session":6}
+{"seq":12,"type":"door","data":"closed","at":1796603469369,"session":6}
+{"seq":13,"type":"card","data":"82:46:54:D0","at":1796603470347,"session":6}
+{"seq":14,"type":"door","data":"open","at":1796603470541,"session":6}
+{"seq":15,"type":"enter","data":"User 1 entered","at":1796603470620,"session":6}
+{"seq":16,"type":"pc_on","data":"PC1 on","at":1796603470671,"session":6}
+{"seq":17,"type":"door","data":"closed","at":1796603473404,"session":6}
+{"seq":18,"type":"card","data":"82:46:54:D0","at":1796603475613,"session":6}
+{"seq":19,"type":"door","data":"open","at":1796603475673,"session":6}
+{"seq":20,"type":"exit","data":"User 1 exited","at":1796603475736,"session":6}
+{"seq":21,"type":"pc_off","data":"PC1 off","at":1796603475798,"session":6}
+{"seq":22,"type":"door","data":"closed","at":1796603478562,"session":6}
+{"seq":23,"type":"motion","data":"detected","at":1796603486159,"session":6}
+{"seq":24,"type":"motion","data":"clear","at":1796603486903,"session":6}
+{"seq":25,"type":"motion","data":"detected","at":1796603489024,"session":6}
+{"seq":26,"type":"motion","data":"clear","at":1796603490051,"session":6}
+{"seq":27,"type":"motion","data":"detected","at":1796603492409,"session":6}
+{"seq":28,"type":"motion","data":"clear","at":1796603493123,"session":6}
+{"seq":29,"type":"card","data":"50:D9:D5:24","at":1796603494462,"session":6}
+{"seq":30,"type":"door","data":"open","at":1796603494552,"session":6}
+{"seq":31,"type":"enter","data":"User 3 entered","at":1796603494764,"session":6}
+{"seq":32,"type":"pc_on","data":"PC3 on","at":1796603494813,"session":6}
+{"seq":33,"type":"motion","data":"detected","at":1796603494898,"session":6}
+{"seq":34,"type":"motion","data":"clear","at":1796603495658,"session":6}
+{"seq":35,"type":"card","data":"50:D9:D5:24","at":1796603496429,"session":6}
+{"seq":36,"type":"exit","data":"User 3 exited","at":1796603496530,"session":6}
+{"seq":37,"type":"pc_off","data":"PC3 off","at":1796603496612,"session":6}
+{"seq":38,"type":"card","data":"60:40:DF:24","at":1796603499291,"session":6}
+{"seq":39,"type":"enter","data":"User 2 entered","at":1796603499336,"session":6}
+{"seq":40,"type":"pc_on","data":"PC2 on","at":1796603499394,"session":6}
+{"seq":41,"type":"motion","data":"detected","at":1796603499441,"session":6}
+{"seq":42,"type":"motion","data":"clear","at":1796603500397,"session":6}
+{"seq":43,"type":"motion","data":"detected","at":1796603504088,"session":6}
+{"seq":44,"type":"door","data":"closed","at":1796603504130,"session":6}
+{"seq":45,"type":"motion","data":"clear","at":1796603504194,"session":6}
+{"seq":46,"type":"card","data":"60:40:DF:24","at":1796603504265,"session":6}
+{"seq":47,"type":"door","data":"open","at":1796603504317,"session":6}
+{"seq":48,"type":"exit","data":"User 2 exited","at":1796603504368,"session":6}
+{"seq":49,"type":"pc_off","data":"PC2 off","at":1796603504524,"session":6}
+{"seq":50,"type":"motion","data":"detected","at":1796603505125,"session":6}
+{"seq":51,"type":"motion","data":"clear","at":1796603506139,"session":6}
+{"seq":52,"type":"door","data":"closed","at":1796603506259,"session":6}
+{"seq":53,"type":"card","data":"82:46:54:D0","at":1796603507160,"session":6}
+{"seq":54,"type":"door","data":"open","at":1796603507241,"session":6}
+{"seq":55,"type":"enter","data":"User 1 entered","at":1796603507293,"session":6}
+{"seq":56,"type":"pc_on","data":"PC1 on","at":1796603507368,"session":6}
+{"seq":57,"type":"motion","data":"detected","at":1796603507557,"session":6}
+{"seq":58,"type":"card","data":"82:46:54:D0","at":1796603508486,"session":6}
+{"seq":59,"type":"exit","data":"User 1 exited","at":1796603508590,"session":6}
+{"seq":60,"type":"pc_off","data":"PC1 off","at":1796603508649,"session":6}
+{"seq":61,"type":"motion","data":"clear","at":1796603508726,"session":6}
+{"seq":62,"type":"door","data":"closed","at":1796603512507,"session":6}
+{"seq":63,"type":"motion","data":"detected","at":1796603512585,"session":6}
+{"seq":64,"type":"motion","data":"clear","at":1796603512636,"session":6}
+{"seq":65,"type":"motion","data":"detected","at":1796603514744,"session":6}
+{"seq":66,"type":"motion","data":"clear","at":1796603515458,"session":6}
+{"seq":67,"type":"motion","data":"detected","at":1796603517597,"session":6}
+{"seq":68,"type":"motion","data":"clear","at":1796603518412,"session":6}
+{"seq":69,"type":"motion","data":"detected","at":1796603520373,"session":6}
+{"seq":70,"type":"motion","data":"clear","at":1796603521023,"session":6}
+{"seq":71,"type":"motion","data":"detected","at":1796603523310,"session":6}
+{"seq":72,"type":"motion","data":"clear","at":1796603524323,"session":6}
+{"seq":73,"type":"motion","data":"detected","at":1796603526093,"session":6}
+{"seq":74,"type":"motion","data":"clear","at":1796603527127,"session":6}
+{"seq":75,"type":"motion","data":"detected","at":1796603528861,"session":6}
+{"seq":76,"type":"motion","data":"clear","at":1796603529582,"session":6}
+{"seq":77,"type":"motion","data":"detected","at":1796603532597,"session":6}
+{"seq":78,"type":"motion","data":"clear","at":1796603533690,"session":6}
+{"seq":79,"type":"motion","data":"detected","at":1796603535211,"session":6}
+{"seq":80,"type":"motion","data":"clear","at":1796603536091,"session":6}
+{"seq":81,"type":"motion","data":"detected","at":1796603538383,"session":6}
+{"seq":82,"type":"motion","data":"clear","at":1796603539411,"session":6}
+{"seq":83,"type":"motion","data":"detected","at":1796603541474,"session":6}
+{"seq":84,"type":"motion","data":"clear","at":1796603542336,"session":6}
+{"seq":85,"type":"motion","data":"detected","at":1796603548537,"session":6}
+{"seq":86,"type":"motion","data":"clear","at":1796603549390,"session":6}
+{"seq":87,"type":"motion","data":"detected","at":1796603551498,"session":6}
+{"seq":88,"type":"motion","data":"clear","at":1796603552308,"session":6}
+{"seq":89,"type":"motion","data":"detected","at":1796603554264,"session":6}
+{"seq":90,"type":"motion","data":"clear","at":1796603555190,"session":6}
+{"seq":91,"type":"motion","data":"detected","at":1796603557995,"session":6}
+{"seq":92,"type":"motion","data":"clear","at":1796603558788,"session":6}
+{"seq":93,"type":"motion","data":"detected","at":1796603562415,"session":6}
+{"seq":94,"type":"motion","data":"clear","at":1796603563502,"session":6}
+{"seq":95,"type":"motion","data":"detected","at":1796603566558,"session":6}
+{"seq":96,"type":"card","data":"60:40:DF:24","at":1796603567351,"session":6}
+{"seq":97,"type":"door","data":"open","at":1796603567409,"session":6}
+{"seq":98,"type":"enter","data":"User 2 entered","at":1796603567506,"session":6}
+{"seq":99,"type":"pc_on","data":"PC2 on","at":1796603567593,"session":6}
+{"seq":100,"type":"motion","data":"clear","at":1796603567653,"session":6}
+{"seq":101,"type":"motion","data":"detected","at":1796603569741,"session":6}
+{"seq":102,"type":"door","data":"closed","at":1796603570457,"session":6}
+{"seq":103,"type":"motion","data":"clear","at":1796603570564,"session":6}
+{"seq":104,"type":"motion","data":"detected","at":1796603572699,"session":6}
+{"seq":105,"type":"motion","data":"clear","at":1796603573716,"session":6}
+{"seq":106,"type":"motion","data":"detected","at":1796603577057,"session":6}
+{"seq":107,"type":"motion","data":"clear","at":1796603578112,"session":6}
+{"seq":108,"type":"pc_off","data":"PC2 off (room empty)","at":1796603587908,"session":6}
+{"seq":109,"type":"motion","data":"detected","at":1796603589387,"session":6}
+{"seq":110,"type":"motion","data":"clear","at":1796603590114,"session":6}
+{"seq":111,"type":"motion","data":"detected","at":1796603594019,"session":6}
+{"seq":112,"type":"motion","data":"clear","at":1796603594122,"session":6}
+{"seq":113,"type":"motion","data":"detected","at":1796603604676,"session":6}
+{"seq":114,"type":"motion","data":"clear","at":1796603605525,"session":6}
+{"seq":115,"type":"motion","data":"detected","at":1796603608847,"session":6}
+{"seq":116,"type":"motion","data":"clear","at":1796603609555,"session":6}
+{"seq":117,"type":"motion","data":"detected","at":1796603612959,"session":6}
+{"seq":118,"type":"motion","data":"clear","at":1796603613850,"session":6}
+{"seq":119,"type":"motion","data":"detected","at":1796603618407,"session":6}
+{"seq":120,"type":"motion","data":"clear","at":1796603619644,"session":6}
+{"seq":121,"type":"motion","data":"detected","at":1796603621557,"session":6}
+{"seq":122,"type":"motion","data":"clear","at":1796603622335,"session":6}
+{"seq":123,"type":"motion","data":"detected","at":1796603623952,"session":6}
+{"seq":124,"type":"motion","data":"clear","at":1796603625221,"session":6}
+{"seq":125,"type":"motion","data":"detected","at":1796603626572,"session":6}
+{"seq":126,"type":"motion","data":"clear","at":1796603627443,"session":6}
+{"seq":127,"type":"motion","data":"detected","at":1796603630182,"session":6}
+{"seq":128,"type":"motion","data":"clear","at":1796603631401,"session":6}
+{"seq":129,"type":"motion","data":"detected","at":1796603633004,"session":6}
+{"seq":130,"type":"motion","data":"clear","at":1796603633993,"session":6}
+{"seq":131,"type":"motion","data":"detected","at":1796603640529,"session":6}
+{"seq":132,"type":"motion","data":"clear","at":1796603641710,"session":6}
+{"seq":133,"type":"motion","data":"detected","at":1796603643140,"session":6}
+{"seq":134,"type":"motion","data":"clear","at":1796603644073,"session":6}
+{"seq":135,"type":"motion","data":"detected","at":1796603645911,"session":6}
+{"seq":136,"type":"motion","data":"clear","at":1796603646612,"session":6}
+{"seq":137,"type":"motion","data":"detected","at":1796603649801,"session":6}
+{"seq":138,"type":"motion","data":"clear","at":1796603650425,"session":6}
+{"seq":139,"type":"motion","data":"detected","at":1796603652711,"session":6}
+{"seq":140,"type":"motion","data":"clear","at":1796603653499,"session":6}
+{"seq":141,"type":"motion","data":"detected","at":1796603656169,"session":6}
+{"seq":142,"type":"motion","data":"clear","at":1796603656778,"session":6}
+{"seq":143,"type":"motion","data":"detected","at":1796603658614,"session":6}
+{"seq":144,"type":"motion","data":"clear","at":1796603661374,"session":6}
+{"seq":145,"type":"motion","data":"detected","at":1796603661602,"session":6}
+{"seq":146,"type":"motion","data":"clear","at":1796603662909,"session":6}
+{"seq":147,"type":"motion","data":"detected","at":1796603664406,"session":6}
+{"seq":148,"type":"motion","data":"clear","at":1796603665502,"session":6}
+{"seq":149,"type":"motion","data":"detected","at":1796603667303,"session":6}
+{"seq":150,"type":"motion","data":"clear","at":1796603668132,"session":6}
+{"seq":151,"type":"motion","data":"detected","at":1796603670201,"session":6}
+{"seq":152,"type":"motion","data":"clear","at":1796603671009,"session":6}
+{"seq":153,"type":"motion","data":"detected","at":1796603672991,"session":6}
+{"seq":154,"type":"motion","data":"clear","at":1796603674065,"session":6}
+{"seq":155,"type":"motion","data":"detected","at":1796603676128,"session":6}
+{"seq":156,"type":"motion","data":"clear","at":1796603677037,"session":6}
+{"seq":157,"type":"motion","data":"detected","at":1796603679459,"session":6}
+{"seq":158,"type":"motion","data":"clear","at":1796603682053,"session":6}
+{"seq":159,"type":"motion","data":"detected","at":1796603682109,"session":6}
+{"seq":160,"type":"motion","data":"clear","at":1796603682955,"session":6}
+{"seq":161,"type":"motion","data":"detected","at":1796603685330,"session":6}
+{"seq":162,"type":"motion","data":"clear","at":1796603686258,"session":6}
+{"seq":163,"type":"motion","data":"detected","at":1796603688221,"session":6}
+{"seq":164,"type":"motion","data":"clear","at":1796603689178,"session":6}
+{"seq":165,"type":"motion","data":"detected","at":1796603691021,"session":6}
+{"seq":166,"type":"motion","data":"clear","at":1796603691948,"session":6}
+{"seq":167,"type":"motion","data":"detected","at":1796603695415,"session":6}
+{"seq":168,"type":"motion","data":"clear","at":1796603696020,"session":6}
+{"seq":169,"type":"motion","data":"detected","at":1796603698703,"session":6}
+{"seq":170,"type":"motion","data":"clear","at":1796603699665,"session":6}
+{"seq":171,"type":"motion","data":"detected","at":1796603701333,"session":6}
+{"seq":172,"type":"motion","data":"clear","at":1796603702285,"session":6}
+{"seq":173,"type":"motion","data":"detected","at":1796603704832,"session":6}
+{"seq":174,"type":"motion","data":"clear","at":1796603705933,"session":6}
+{"seq":175,"type":"motion","data":"detected","at":1796604035825,"session":6}
+{"seq":176,"type":"motion","data":"clear","at":1796604036724,"session":6}
+{"seq":177,"type":"motion","data":"detected","at":1796604061944,"session":6}
+{"seq":178,"type":"motion","data":"clear","at":1796604063025,"session":6}
+{"seq":179,"type":"motion","data":"detected","at":1796604097488,"session":6}
+{"seq":180,"type":"motion","data":"clear","at":1796604098404,"session":6}
+{"seq":181,"type":"motion","data":"detected","at":1796604101070,"session":6}
+{"seq":182,"type":"motion","data":"clear","at":1796604101695,"session":6}
+{"seq":183,"type":"motion","data":"detected","at":1796604113117,"session":6}
+{"seq":184,"type":"motion","data":"clear","at":1796604114075,"session":6}
+{"seq":185,"type":"motion","data":"detected","at":1796604117155,"session":6}
+{"seq":186,"type":"motion","data":"clear","at":1796604117803,"session":6}
+{"seq":187,"type":"motion","data":"detected","at":1796604125972,"session":6}
+{"seq":188,"type":"motion","data":"clear","at":1796604127199,"session":6}
+{"seq":189,"type":"motion","data":"detected","at":1796604128626,"session":6}
+{"seq":190,"type":"motion","data":"clear","at":1796604129650,"session":6}
+{"seq":191,"type":"motion","data":"detected","at":1796604132617,"session":6}
+{"seq":192,"type":"motion","data":"clear","at":1796604133520,"session":6}
+{"seq":193,"type":"motion","data":"detected","at":1796604234176,"session":6}
+{"seq":194,"type":"motion","data":"clear","at":1796604235120,"session":6}
+{"seq":195,"type":"motion","data":"detected","at":1796604253511,"session":6}
+{"seq":196,"type":"motion","data":"clear","at":1796604254566,"session":6}
+{"seq":197,"type":"motion","data":"detected","at":1796604285716,"session":6}
+{"seq":198,"type":"motion","data":"clear","at":1796604286421,"session":6}
+{"seq":199,"type":"motion","data":"detected","at":1796604289704,"session":6}
+{"seq":200,"type":"motion","data":"clear","at":1796604290712,"session":6}
+{"seq":201,"type":"motion","data":"detected","at":1796604293373,"session":6}
+{"seq":202,"type":"motion","data":"clear","at":1796604293931,"session":6}
+{"seq":203,"type":"motion","data":"detected","at":1796604330401,"session":6}
+{"seq":204,"type":"motion","data":"clear","at":1796604331168,"session":6}
+{"seq":205,"type":"motion","data":"detected","at":1796604340763,"session":6}
+{"seq":206,"type":"motion","data":"clear","at":1796604341914,"session":6}
+{"seq":207,"type":"motion","data":"detected","at":1796604348238,"session":6}
+{"seq":208,"type":"motion","data":"clear","at":1796604349362,"session":6}
+{"seq":209,"type":"motion","data":"detected","at":1796604350844,"session":6}
+{"seq":210,"type":"motion","data":"clear","at":1796604351792,"session":6}
+{"seq":211,"type":"motion","data":"detected","at":1796604378236,"session":6}
+{"seq":212,"type":"motion","data":"clear","at":1796604379193,"session":6}
+{"seq":213,"type":"motion","data":"detected","at":1796604383999,"session":6}
+{"seq":214,"type":"motion","data":"clear","at":1796604384922,"session":6}
+{"seq":215,"type":"motion","data":"detected","at":1796604387335,"session":6}
+{"seq":216,"type":"motion","data":"clear","at":1796604388231,"session":6}
+{"seq":217,"type":"motion","data":"detected","at":1796604390576,"session":6}
+{"seq":218,"type":"motion","data":"clear","at":1796604391569,"session":6}
+{"seq":219,"type":"motion","data":"detected","at":1796604393880,"session":6}
+{"seq":220,"type":"motion","data":"clear","at":1796604394965,"session":6}
+{"seq":221,"type":"motion","data":"detected","at":1796604397998,"session":6}
+{"seq":222,"type":"motion","data":"clear","at":1796604399070,"session":6}
+{"seq":223,"type":"motion","data":"detected","at":1796604401133,"session":6}
+{"seq":224,"type":"motion","data":"clear","at":1796604401828,"session":6}
+{"seq":225,"type":"motion","data":"detected","at":1796604406928,"session":6}
+{"seq":226,"type":"motion","data":"clear","at":1796604407629,"session":6}
+{"seq":227,"type":"motion","data":"detected","at":1796604409936,"session":6}
+{"seq":228,"type":"motion","data":"clear","at":1796604410882,"session":6}
+{"seq":229,"type":"motion","data":"detected","at":1796604413111,"session":6}
+{"seq":230,"type":"motion","data":"clear","at":1796604414214,"session":6}
+{"seq":231,"type":"motion","data":"detected","at":1796604415874,"session":6}
+{"seq":232,"type":"motion","data":"clear","at":1796604416808,"session":6}
+{"seq":233,"type":"motion","data":"detected","at":1796604426105,"session":6}
+{"seq":234,"type":"motion","data":"clear","at":1796604427102,"session":6}
+{"seq":235,"type":"motion","data":"detected","at":1796604429183,"session":6}
+{"seq":236,"type":"motion","data":"clear","at":1796604429977,"session":6}
+{"seq":237,"type":"motion","data":"detected","at":1796604434423,"session":6}
+{"seq":238,"type":"motion","data":"clear","at":1796604435372,"session":6}
+{"seq":239,"type":"motion","data":"detected","at":1796604442810,"session":6}
+{"seq":240,"type":"motion","data":"clear","at":1796604443675,"session":6}
+{"seq":241,"type":"motion","data":"detected","at":1796604445355,"session":6}
+{"seq":242,"type":"motion","data":"clear","at":1796604446087,"session":6}
+{"seq":243,"type":"motion","data":"detected","at":1796604451124,"session":6}
+{"seq":244,"type":"motion","data":"clear","at":1796604452415,"session":6}
+{"seq":245,"type":"motion","data":"detected","at":1796604734519,"session":6}
+{"seq":246,"type":"motion","data":"clear","at":1796604735428,"session":6}
+{"seq":247,"type":"motion","data":"detected","at":1796604738738,"session":6}
+{"seq":248,"type":"motion","data":"clear","at":1796604739791,"session":6}
+{"seq":249,"type":"motion","data":"detected","at":1796604784291,"session":6}
+{"seq":250,"type":"motion","data":"clear","at":1796604785244,"session":6}
+{"seq":251,"type":"motion","data":"detected","at":1796604786886,"session":6}
+{"seq":252,"type":"motion","data":"clear","at":1796604788104,"session":6}
+{"seq":253,"type":"motion","data":"detected","at":1796604792589,"session":6}
+{"seq":254,"type":"motion","data":"clear","at":1796604792634,"session":6}
+{"seq":255,"type":"card","data":"60:40:DF:24","at":1796604792684,"session":6}
+{"seq":256,"type":"door","data":"open","at":1796604792745,"session":6}
+{"seq":257,"type":"enter","data":"User 2 entered","at":1796604792800,"session":6}
+{"seq":258,"type":"pc_on","data":"PC2 on","at":1796604792849,"session":6}
+{"seq":259,"type":"motion","data":"detected","at":1796604795058,"session":6}
+{"seq":260,"type":"door","data":"closed","at":1796604796151,"session":6}
+{"seq":261,"type":"motion","data":"clear","at":1796604796226,"session":6}
+{"seq":262,"type":"motion","data":"detected","at":1796604797805,"session":6}
+{"seq":263,"type":"motion","data":"clear","at":1796604798726,"session":6}
+{"seq":264,"type":"motion","data":"detected","at":1796604800474,"session":6}
+{"seq":265,"type":"motion","data":"clear","at":1796604801363,"session":6}
+{"seq":266,"type":"motion","data":"detected","at":1796604803695,"session":6}
+{"seq":267,"type":"motion","data":"clear","at":1796604804365,"session":6}
+{"seq":268,"type":"motion","data":"detected","at":1796604806419,"session":6}
+{"seq":269,"type":"card","data":"50:D9:D5:24","at":1796604807344,"session":6}
+{"seq":270,"type":"door","data":"open","at":1796604807394,"session":6}
+{"seq":271,"type":"enter","data":"User 3 entered","at":1796604807444,"session":6}
+{"seq":272,"type":"pc_on","data":"PC3 on","at":1796604807517,"session":6}
+{"seq":273,"type":"motion","data":"clear","at":1796604807593,"session":6}
+{"seq":274,"type":"motion","data":"detected","at":1796604809171,"session":6}
+{"seq":275,"type":"motion","data":"clear","at":1796604810097,"session":6}
+{"seq":276,"type":"door","data":"closed","at":1796604810237,"session":6}
+{"seq":277,"type":"motion","data":"detected","at":1796604812183,"session":6}
+{"seq":278,"type":"motion","data":"clear","at":1796604813089,"session":6}
+{"seq":279,"type":"motion","data":"detected","at":1796604815097,"session":6}
+{"seq":280,"type":"motion","data":"clear","at":1796604816032,"session":6}
+{"seq":281,"type":"motion","data":"detected","at":1796604818433,"session":6}
+{"seq":282,"type":"motion","data":"clear","at":1796604819510,"session":6}
+{"seq":283,"type":"motion","data":"detected","at":1796604822193,"session":6}
+{"seq":284,"type":"motion","data":"clear","at":1796604823354,"session":6}
+{"seq":285,"type":"motion","data":"detected","at":1796604826373,"session":6}
+{"seq":286,"type":"motion","data":"clear","at":1796604827311,"session":6}
+{"seq":287,"type":"motion","data":"detected","at":1796604828729,"session":6}
+{"seq":288,"type":"motion","data":"clear","at":1796604829611,"session":6}
+{"seq":289,"type":"motion","data":"detected","at":1796604831660,"session":6}
+{"seq":290,"type":"motion","data":"clear","at":1796604832731,"session":6}
+{"seq":291,"type":"motion","data":"detected","at":1796604835360,"session":6}
+{"seq":292,"type":"motion","data":"clear","at":1796604836263,"session":6}
+{"seq":293,"type":"motion","data":"detected","at":1796604838502,"session":6}
+{"seq":294,"type":"motion","data":"clear","at":1796604839396,"session":6}
+{"seq":295,"type":"motion","data":"detected","at":1796604842316,"session":6}
+{"seq":296,"type":"motion","data":"clear","at":1796604842998,"session":6}
+{"seq":297,"type":"pc_off","data":"PC2 off (room empty)","at":1796604853087,"session":6}
+{"seq":298,"type":"pc_off","data":"PC3 off (room empty)","at":1796604853172,"session":6}
+{"seq":299,"type":"motion","data":"detected","at":1796604858363,"session":6}
+{"seq":300,"type":"motion","data":"clear","at":1796604859448,"session":6}
+{"seq":301,"type":"card","data":"50:D9:D5:24","at":1796604859793,"session":6}
+{"seq":302,"type":"door","data":"open","at":1796604859865,"session":6}
+{"seq":303,"type":"enter","data":"User 3 entered","at":1796604859928,"session":6}
+{"seq":304,"type":"pc_on","data":"PC3 on","at":1796604860020,"session":6}
+{"seq":305,"type":"motion","data":"detected","at":1796604861250,"session":6}
+{"seq":306,"type":"motion","data":"clear","at":1796604862315,"session":6}
+{"seq":307,"type":"door","data":"closed","at":1796604862959,"session":6}
+{"seq":308,"type":"motion","data":"detected","at":1796604865195,"session":6}
+{"seq":309,"type":"motion","data":"clear","at":1796604866193,"session":6}
+{"seq":310,"type":"card","data":"50:D9:D5:24","at":1796604866251,"session":6}
+{"seq":311,"type":"door","data":"open","at":1796604866303,"session":6}
+{"seq":312,"type":"exit","data":"User 3 exited","at":1796604866353,"session":6}
+{"seq":313,"type":"pc_off","data":"PC3 off","at":1796604866401,"session":6}
+{"seq":314,"type":"motion","data":"detected","at":1796604868296,"session":6}
+{"seq":315,"type":"motion","data":"clear","at":1796604869042,"session":6}
+{"seq":316,"type":"door","data":"closed","at":1796604869278,"session":6}
+{"seq":317,"type":"motion","data":"detected","at":1796604872362,"session":6}
+{"seq":318,"type":"motion","data":"clear","at":1796604873056,"session":6}
+{"seq":319,"type":"motion","data":"detected","at":1796604874839,"session":6}
+{"seq":320,"type":"motion","data":"clear","at":1796604875814,"session":6}
+{"seq":321,"type":"motion","data":"detected","at":1796604877492,"session":6}
+{"seq":322,"type":"motion","data":"clear","at":1796604878237,"session":6}
+{"seq":323,"type":"motion","data":"detected","at":1796604880448,"session":6}
+{"seq":324,"type":"motion","data":"clear","at":1796604881311,"session":6}
+{"seq":325,"type":"motion","data":"detected","at":1796604883188,"session":6}
+{"seq":326,"type":"motion","data":"clear","at":1796604884434,"session":6}
+{"seq":327,"type":"motion","data":"detected","at":1796604886074,"session":6}
+{"seq":328,"type":"motion","data":"clear","at":1796604886627,"session":6}
+{"seq":329,"type":"motion","data":"detected","at":1796604889233,"session":6}
+{"seq":330,"type":"motion","data":"clear","at":1796604890128,"session":6}
